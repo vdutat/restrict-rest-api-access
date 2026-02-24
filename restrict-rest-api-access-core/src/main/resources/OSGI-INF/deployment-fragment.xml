@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<fragment version="1">
+
+  <extension target="web#LAST-SERVLET">
+
+<!-- 
+    <filter>
+      <display-name>REST API blocker</display-name>
+      <filter-name>RestApiWorkflowFilter</filter-name>
+      <filter-class>
+        com.acme.nuxeo.filter.RestApiWorkflowFilter
+      </filter-class>
+    </filter>
+    
+    <!- make it match every REST API request ->
+    <filter-mapping>
+      <filter-name>RestApiWorkflowFilter</filter-name>
+      <url-pattern>/api/*</url-pattern>
+      <url-pattern>/site/*</url-pattern>
+      <dispatcher>REQUEST</dispatcher>
+      <dispatcher>FORWARD</dispatcher>
+    </filter-mapping>
+ -->
+
+    <filter>
+      <display-name>REST API automation blocker</display-name>
+      <filter-name>RestApiAutomationFilter</filter-name>
+      <filter-class>
+        com.acme.nuxeo.filter.RestApiAutomationFilter
+      </filter-class>
+    </filter>
+    
+    <!-- make it match every REST API automation request -->
+    <filter-mapping>
+      <filter-name>RestApiAutomationFilter</filter-name>
+      <url-pattern>/api/*</url-pattern>
+      <url-pattern>/site/*</url-pattern>
+      <dispatcher>REQUEST</dispatcher>
+      <dispatcher>FORWARD</dispatcher>
+    </filter-mapping>
+
+  </extension>
+
+</fragment>
