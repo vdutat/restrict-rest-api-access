@@ -24,10 +24,10 @@ public class RestApiAutomationFilter implements Filter {
     private static final String RESTRICTED_GROUP_PROP = "org.nuxeo.restapi.workflow.restricted-group";
 
     protected List<String> urlsContain = Arrays.asList(
-            "/@op/KM.PublishDocument",
-            "/@op/Document.GetKmNuxeoExtendedPropertiesOperation",
-            "/automation/KM.PublishDocument",
-            "/automation/Document.GetKmNuxeoExtendedPropertiesOperation");
+            "/@op/CustomOp1",
+            "/@op/CustomOp2",
+            "/automation/CustomOp1",
+            "/automation/CustomOp2");
 
     @Override
     public void doFilter(ServletRequest request, ServletResponse response, FilterChain chain)
